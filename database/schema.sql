@@ -48,10 +48,6 @@ CREATE TABLE IF NOT EXISTS `categories` (
   KEY `idx_categories_active` (`is_active`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
--- ------------------------------------------------------------
--- courses
--- ------------------------------------------------------------
-CREATE TABLE IF NOT EXISTS `courses` () ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;-- ------------------------------------------------------------
 -- courses
 -- ------------------------------------------------------------
 CREATE TABLE IF NOT EXISTS `courses` (
